@@ -1,0 +1,18 @@
+services:
+  db:
+    image: postgres:16
+    container_name: 15-nest-angular
+
+    ports:
+      - "5432:5432"
+
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_USER: postgres
+      POSTGRES_DB: nest-angular
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
